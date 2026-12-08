@@ -377,9 +377,11 @@ parameter-matched control), per the paper's own framing.
 - The clinical dataset (see above).
 - Compiled/binary artifacts (`.pyc`, `__pycache__` — stripped).
 - Exploratory/one-off scripts not needed to reproduce any reported
-  number (debugging notebooks, scratch preprocessing variants, a few
-  abandoned feature branches such as an anatomy-constrained-graph
-  module that is not discussed in the paper).
+  number (debugging notebooks, scratch preprocessing variants). One
+  exploratory module that *is* still included despite being unused in
+  the paper is `model_llava/llava/model/anatomy_graph.py`, an
+  abandoned anatomy-constrained-graph feature branch — kept for
+  transparency and flagged as unused in `model_llava/README.md`.
 - The full commit/experiment history behind every number in the paper —
   this release is the current, verified-correct script set, not an
   archive of every intermediate (and sometimes buggy) version tried
